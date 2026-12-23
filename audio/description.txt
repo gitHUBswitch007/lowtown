@@ -1,0 +1,3 @@
+here is the audio files
+  these are useful for the game to have its realistic sounds
+  when you are offline, these sounds won't load
